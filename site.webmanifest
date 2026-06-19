@@ -1,0 +1,47 @@
+{
+  "name": "The Presence - Signature Studio",
+  "short_name": "The Presence",
+  "description": "The Presence is a premium signature studio crafting high-end web experiences, intelligent systems, and timeless digital products. We build what should be felt.",
+  "start_url": "/",
+  "scope": "/",
+  "id": "/",
+  "display": "standalone",
+  "background_color": "#F4EEE7",
+  "theme_color": "#1A0D0A",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/ThePresence.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/ThePresence.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ],
+  "categories": [
+    "business",
+    "design",
+    "productivity",
+    "technology",
+    "AI",
+    "web development"
+  ],
+  "orientation": "portrait-primary",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone"
+  ]
+}

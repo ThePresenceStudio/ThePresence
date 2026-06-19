@@ -1,0 +1,42 @@
+# ═══════════════════════════════════════════════════════
+# robots.txt — The Presence | Signature Studio
+# https://www.thepresence.io
+# ═══════════════════════════════════════════════════════
+
+# Allow all well-behaved search engine crawlers
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://www.thepresence.io/sitemap.xml
+
+# ── Specific crawler directives ──────────────────────────
+
+# Google
+User-agent: Googlebot
+Allow: /
+
+# Bing
+User-agent: Bingbot
+Allow: /
+
+# DuckDuckGo
+User-agent: DuckDuckBot
+Allow: /
+
+# LinkedIn (for link previews)
+User-agent: LinkedInBot
+Allow: /
+
+# Facebook (for Open Graph previews)
+User-agent: facebookexternalhit
+Allow: /
+
+# Twitter / X (for card previews)
+User-agent: Twitterbot
+Allow: /
+
+# WhatsApp (for link previews)
+User-agent: WhatsApp
+Allow: /
+
